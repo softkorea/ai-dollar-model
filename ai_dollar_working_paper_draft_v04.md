@@ -462,7 +462,7 @@ Convergence diagnostics confirm that Monte Carlo results are stable across simul
 
 ## Appendix C: Model Source Code
 
-The complete model source code (Python, v0.4) — including all figures, Monte Carlo simulations, and raw data export — is available at: https://github.com/drsoftkorea/ai-dollar-model
+The complete model source code (Python, v0.4) — including all figures, Monte Carlo simulations, and raw data export — is available at: https://github.com/softkorea/ai-dollar-model
 
 -----
 
