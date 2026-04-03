@@ -1,0 +1,175 @@
+{
+  "model_version": "0.4",
+  "data_anchors": {
+    "oil": {
+      "output_2024_mbd": 105.0,
+      "output_2026_mbd": 108.6,
+      "usd_share_2024": 0.8,
+      "usd_decline_rate": 0.015,
+      "fragmentation_extra_usd_decline": 0.01,
+      "export_share": 0.63,
+      "price_2024": 71.0,
+      "demand_elasticity": -0.1,
+      "medium_run_elasticity": -0.25,
+      "elasticity_adaptation_years": 2.0,
+      "hormuz_gross_disruption": 0.15,
+      "mitigation_buffer": 0.07,
+      "hormuz_tail_start_year": 2029.0,
+      "hormuz_tail_years": 4.0,
+      "hormuz_tail_decay": 0.6,
+      "output_decline_rate": 0.005
+    },
+    "ai": {
+      "semiconductor_2025": 200000000000.0,
+      "hyperscaler_capex_2026": 635000000000.0,
+      "datacenter_invest_2025": 580000000000.0,
+      "opex_base_2026": 150000000000.0,
+      "ai_cagr_mean": 0.35,
+      "ai_cagr_sigma": 0.08,
+      "opex_cagr_ratio": 1.2,
+      "it_load_share": 0.5,
+      "capex_xb_start": 0.55,
+      "capex_xb_growth": 0.01,
+      "capex_xb_cap_years": 8.0,
+      "capex_usd_share": 0.92,
+      "capex_foreign_demand_start": 0.35,
+      "capex_foreign_demand_growth": 0.01,
+      "capex_foreign_demand_cap_years": 8.0,
+      "fragmentation_capex_foreign_premium": 0.08,
+      "prolonged_hormuz_capex_foreign_passthrough": 0.6,
+      "prolonged_hormuz_premium_start_year": 2028.0,
+      "prolonged_hormuz_premium_ramp_years": 3.0,
+      "opex_xb_start": 0.3,
+      "opex_xb_growth": 0.02,
+      "opex_xb_cap_years": 10.0,
+      "opex_usd_start": 0.88,
+      "opex_usd_decline": 0.005,
+      "opex_usd_cap_years": 8.0,
+      "capex_ceiling": 4000000000000.0,
+      "scurve_steepness_base": 0.384,
+      "depreciation_rate": 0.25,
+      "opex_per_capital": 0.25,
+      "initial_capital_2024": 300000000000.0
+    },
+    "energy": {
+      "oil_to_energy_passthrough": 0.5,
+      "capex_energy_lambda": 0.15,
+      "opex_energy_lambda": 0.1,
+      "energy_drag_floor_capex": 0.6,
+      "energy_drag_floor_opex": 0.85
+    },
+    "mc": {
+      "usd_decline_sigma": 0.005,
+      "usd_decline_clip": [
+        0.005,
+        0.035
+      ],
+      "ai_cagr_clip": [
+        0.15,
+        0.55
+      ],
+      "petro_noise_sigma": 0.03,
+      "ai_noise_sigma": 0.05,
+      "energy_noise_sigma": 0.05,
+      "ar1_rho": 0.7
+    }
+  },
+  "hhi": {
+    "Global Oil Production": {
+      "hhi": 512.885,
+      "shares": {
+        "United States": 0.132,
+        "Saudi Arabia": 0.105,
+        "Russia": 0.095,
+        "Canada": 0.055,
+        "Iraq": 0.045,
+        "China": 0.040999999999999995,
+        "Brazil": 0.035,
+        "UAE": 0.032,
+        "Iran": 0.032,
+        "Kuwait": 0.027000000000000003,
+        "Norway": 0.02,
+        "Kazakhstan": 0.019,
+        "Mexico": 0.019,
+        "Nigeria": 0.013999999999999999,
+        "Libya": 0.012,
+        "Angola": 0.011000000000000001,
+        "Algeria": 0.01,
+        "Colombia": 0.008,
+        "Oman": 0.008,
+        "UK": 0.008,
+        "Venezuela": 0.009000000000000001,
+        "Indonesia": 0.006999999999999999,
+        "India": 0.006999999999999999,
+        "Argentina": 0.006999999999999999,
+        "Egypt": 0.006,
+        "Malaysia": 0.006,
+        "Ecuador": 0.005,
+        "Australia": 0.004,
+        "Thailand": 0.004,
+        "Vietnam": 0.003,
+        "Other producers (50 countries, 20.5% total)": 0.0040999999999999995
+      }
+    },
+    "AI Chip Design (Country)": {
+      "hhi": 9038.0,
+      "shares": {
+        "United States": 0.95,
+        "China": 0.03,
+        "Others": 0.02
+      }
+    },
+    "HBM Memory (Country)": {
+      "hhi": 6682.000000000001,
+      "shares": {
+        "South Korea": 0.79,
+        "United States": 0.21
+      }
+    },
+    "Advanced Foundry (Country)": {
+      "hhi": 5160.0,
+      "shares": {
+        "Taiwan": 0.7,
+        "South Korea": 0.12,
+        "United States": 0.08,
+        "China": 0.06,
+        "Others": 0.04
+      }
+    }
+  },
+  "results_summary": {
+    "baseline": {
+      "name": "Baseline Transition",
+      "p10": 2031.2727943310567,
+      "p50": 2032.2224788598419,
+      "p90": 2033.603604754862,
+      "pct_cross": 97.6,
+      "directional_p10": 2033.5422459202414,
+      "directional_p50": 2034.3287837561866,
+      "directional_p90": 2034.8608107169414,
+      "directional_pct_cross": 44.79
+    },
+    "prolonged_hormuz": {
+      "name": "Prolonged Hormuz Closure",
+      "p10": 2031.2171322144009,
+      "p50": 2032.0704265618692,
+      "p90": 2033.2856174778958,
+      "pct_cross": 98.66,
+      "directional_p10": 2032.9566018178648,
+      "directional_p50": 2033.8443994407758,
+      "directional_p90": 2034.714558301413,
+      "directional_pct_cross": 73.71
+    },
+    "fragmentation": {
+      "name": "Sovereign AI Fragmentation",
+      "p10": 2030.8499426564465,
+      "p50": 2031.7180805340477,
+      "p90": 2033.0062608866942,
+      "pct_cross": 99.03999999999999,
+      "directional_p10": 2032.637051785764,
+      "directional_p50": 2033.529322057242,
+      "directional_p90": 2034.5419061872124,
+      "directional_pct_cross": 84.87
+    }
+  }
+}
